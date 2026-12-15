@@ -1,0 +1,22 @@
+#stores the project setting in one place instead of hardcoding them throughout the python files
+project:
+  name:"Linear Regression"
+  description:"Predict marks based on study hours"
+
+data:
+  source:"synthetic"
+  test_size:0.2
+  random_state:0
+
+model:
+  algorithm:"LinearRegression"
+
+training:
+  save_model:true
+
+output:
+  #model path is the location and filename where the trained model will be saved
+  model_path: "lab1/models/linear_regression.joblib"
+  #folder where you store the experiment outputs 
+  results_path: "lab1/results/"
+  metadata_path: "lab1/models/metadata.json"

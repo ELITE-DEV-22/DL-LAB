@@ -1,0 +1,24 @@
+
+{
+    "model_name": "Linear Regression",
+    "algorithm": "LinearRegression",
+    "dataset": "Hours vs Marks",
+
+    "features": ["Hours"],
+    "target": "Marks",
+
+    "training_samples": 8,
+    "testing_samples": 2,
+
+    "parameters": {
+        "test_size": 0.2,
+        "random_state": 0
+    },
+
+    "metrics": {
+        "MAE": null,
+        "MSE": null,
+        "RMSE": null,
+        "R2": null
+    }
+}

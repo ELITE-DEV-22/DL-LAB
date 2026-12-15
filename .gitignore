@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# macOS system files
+.DS_Store
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# Trained model files (generated)
+lab1/models/*.joblib
+lab1/models/*.pkl
+lab1/models/*.pickle
+
+# Generated experiment results
+lab1/results/*
+!lab1/results/.gitkeep
+
+# Log files
+*.log
